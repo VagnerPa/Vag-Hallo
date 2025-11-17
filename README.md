@@ -1,2 +1,2 @@
-# Vag-Hallo
-Trabalho de Conclusão do Ensino Técnico/TCC
+# Halloween
+Trabalho de conclusão de Ensino Técnico
